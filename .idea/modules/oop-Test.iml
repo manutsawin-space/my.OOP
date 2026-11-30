@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component inherit-compiler-output="false" name="NewModuleRootManager">
+    <output url="file://$MODULE_DIR$/../../out/production/oop-Test" />
+    <output-test url="file://$MODULE_DIR$/../../out/test/oop-Test" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../src/Test">
+      <sourceFolder url="file://$MODULE_DIR$/../../src/Test" isTestSource="false" packagePrefix="Test" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

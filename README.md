@@ -31,7 +31,8 @@ To work with this project, you need:
     ```bash
     cd my.OOP
     ```
-3. Import the project into your preferred IDE.
+3. In IntelliJ IDEA, open the repository folder with **File → Open**. The checked-in modules register each lab, homework, and project as a separate Java source root.
+4. Select an installed JDK under **File → Project Structure → Project** if prompted. Open a file with a main method, such as `src/Lab_04/Main.java` or `src/Lab_01/Dog/Tester.java`, and click the green Run arrow beside the method.
 
 ---
 
